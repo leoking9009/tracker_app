@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>운동관리 앱</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 운동관리 앱</h1>
+        </header>
+        
+        <main>
+            <section class="add-workout">
+                <h2>운동 기록하기</h2>
+                <form id="workoutForm">
+                    <input type="text" id="exerciseName" placeholder="운동 종목" required>
+                    <input type="number" id="duration" placeholder="시간 (분)" required>
+                    <input type="number" id="calories" placeholder="칼로리" required>
+                    <input type="date" id="workoutDate" required>
+                    <button type="submit">기록 추가</button>
+                </form>
+            </section>
+            
+            <section class="workout-stats">
+                <h2>통계</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>총 운동 횟수</h3>
+                        <span id="totalWorkouts">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>총 시간</h3>
+                        <span id="totalDuration">0분</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>총 칼로리</h3>
+                        <span id="totalCalories">0kcal</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="workout-list">
+                <h2>운동 기록</h2>
+                <div id="workoutRecords"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
